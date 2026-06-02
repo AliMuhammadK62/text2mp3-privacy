@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Text2MP3</title>
+<meta name="description" content="Privacy policy for Text2MP3, an offline on-device text-to-speech app. No data collected, no tracking.">
+<style>
+  :root{
+    --bg:#121216; --panel:#1b1c24; --fg:#e9eaee; --dim:#9a9da8;
+    --accent:#00c88c; --accent2:#508cff; --border:#2a2b34;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.65 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    padding:0 16px;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:40px 0 64px}
+  header{display:flex; align-items:center; gap:14px; margin-bottom:8px}
+  .logo{width:46px;height:46px;border-radius:12px;background:var(--panel);
+    display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+  h1{font-size:26px; margin:0; letter-spacing:.2px}
+  h1 .brand{color:var(--accent)}
+  .meta{color:var(--dim); font-size:14px; margin:4px 0 28px}
+  h2{font-size:18px; margin:30px 0 10px; color:var(--accent)}
+  a{color:var(--accent2)}
+  table{width:100%; border-collapse:collapse; margin:10px 0; font-size:14.5px}
+  th,td{border:1px solid var(--border); padding:8px 10px; text-align:left; vertical-align:top}
+  th{background:var(--panel); color:var(--fg)}
+  code{background:var(--panel); padding:1px 6px; border-radius:5px; font-size:13px}
+  ul{padding-left:20px} li{margin:5px 0}
+  .card{background:var(--panel); border:1px solid var(--border);
+    border-radius:12px; padding:16px 18px; margin:18px 0}
+  footer{margin-top:40px; padding-top:18px; border-top:1px solid var(--border);
+    color:var(--dim); font-size:13.5px}
+  .pill{display:inline-block;background:rgba(0,200,140,.12);color:var(--accent);
+    border:1px solid rgba(0,200,140,.3);border-radius:999px;padding:2px 10px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">
+      <svg width="30" height="30" viewBox="0 0 108 108" aria-hidden="true">
+        <g transform="translate(54,58) scale(0.62) translate(-54,-54)">
+          <circle cx="54" cy="30" r="6" fill="#00C88C"/>
+          <rect x="51" y="42" width="6" height="24" fill="#00C88C"/>
+          <rect x="38" y="52" width="6" height="12" fill="#508CFF"/>
+          <rect x="64" y="52" width="6" height="12" fill="#508CFF"/>
+          <path d="M44,72 q10,8 20,0 v4 q-10,8 -20,0 z" fill="#508CFF"/>
+        </g>
+      </svg>
+    </div>
+    <h1>Privacy Policy — <span class="brand">Text2MP3</span></h1>
+  </header>
+  <p class="meta">
+    <span class="pill">No data collected</span>
+    &nbsp;App: <code>com.alimuhammad.text2mp3</code> · Developer: Ali Muhammad ·
+    Contact: <a href="mailto:alimuhammadk62@gmail.com">alimuhammadk62@gmail.com</a><br>
+    Last updated: 31 May 2026
+  </p>
+
+  <div class="card">
+    <strong>Summary.</strong> Text2MP3 is an <strong>on-device, offline-first</strong>
+    text-to-speech app. It does <strong>not</strong> collect, store, or transmit any
+    personal information to the developer or to any analytics, advertising, or tracking
+    service. There are no accounts, no sign-in, and no SDKs that profile you.
+  </div>
+
+  <h2>What the app processes (and where)</h2>
+  <table>
+    <tr><th>Data / content</th><th>Where it is processed</th><th>Leaves the device?</th></tr>
+    <tr><td>Text you type or paste</td><td>On device</td><td>No</td></tr>
+    <tr><td>Documents you open (PDF, EPUB, DOCX, HTML, Markdown, TXT)</td><td>On device</td><td>No</td></tr>
+    <tr><td>Images you scan (OCR)</td><td>On device, via Google ML Kit's bundled offline model</td><td>No</td></tr>
+    <tr><td>Speech audio (WAV/MP3/M4A) you generate or export</td><td>On device (app storage / Downloads)</td><td>No</td></tr>
+    <tr><td>App settings &amp; pronunciation dictionary</td><td>On device (app private storage)</td><td>Only via your own Android Auto Backup, if enabled</td></tr>
+  </table>
+  <p>All speech synthesis and text extraction happens <strong>locally</strong> on your
+  device using the bundled Piper / sherpa-onnx engine. Your documents, images, and
+  typed text are never uploaded to the developer.</p>
+
+  <h2>Network use</h2>
+  <p>The app requests the <code>INTERNET</code> permission for two clearly bounded purposes:</p>
+  <ul>
+    <li><strong>Voice downloads.</strong> When you choose to download an additional voice
+      in <em>Manage voices…</em>, the app fetches that voice model from a public model
+      host. Only the standard request needed to download the file is made; no personal
+      data is attached.</li>
+    <li><strong>"Read web URL" feature.</strong> When <em>you</em> paste a web address to
+      be read aloud, the app fetches <strong>that page directly from the website you
+      specified</strong> so it can extract the article text. This is the same request
+      your browser would make. The URL is <strong>not</strong> sent to the developer and
+      is not logged off-device.</li>
+  </ul>
+  <p>The app performs no background network activity, contains no advertising, and
+  includes no third-party analytics or crash-reporting SDKs.</p>
+
+  <h2>Permissions and why they are needed</h2>
+  <ul>
+    <li><strong>INTERNET / ACCESS_NETWORK_STATE</strong> — download voices on request;
+      fetch a URL you ask to be read.</li>
+    <li><strong>FOREGROUND_SERVICE / FOREGROUND_SERVICE_MEDIA_PLAYBACK</strong> — run the
+      background "Read aloud" player with media-style notification controls.</li>
+    <li><strong>POST_NOTIFICATIONS</strong> (Android 13+) — show the playback notification.</li>
+    <li><strong>WRITE_EXTERNAL_STORAGE</strong> (Android 9 and below only) — save exported
+      audio into the public <em>Downloads</em> folder on older devices. On Android 10+ the
+      app uses scoped storage and does not request this permission.</li>
+  </ul>
+  <p>The app does <strong>not</strong> request location, contacts, microphone, camera
+  (images are chosen from existing photos/files), phone, or any other sensitive permission.</p>
+
+  <h2>Data sharing and selling</h2>
+  <p>The app does not share or sell any data. There is nothing to share — no data is collected.</p>
+
+  <h2>Children</h2>
+  <p>The app is a general-purpose utility and is safe for all ages. It does not knowingly
+  collect any information from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be published at this same public URL,
+  with a new "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:alimuhammadk62@gmail.com">alimuhammadk62@gmail.com</a></p>
+
+  <footer>
+    Text2MP3 is open-source (GPLv3). Source code:
+    <a href="https://github.com/AliMuhammadK62/text2mp3">github.com/AliMuhammadK62/text2mp3</a>
+  </footer>
+</div>
+</body>
+</html>
